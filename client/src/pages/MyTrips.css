@@ -1,0 +1,80 @@
+/* My Trips Page Premium Theme */
+.my-trips-page {
+  padding: 90px 0 60px;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.trips-section {
+  margin-top: 20px;
+}
+
+.trips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.my-trip-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: var(--transition-base);
+}
+
+.my-trip-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 30px var(--accent-glow);
+}
+
+.trip-main {
+  flex: 1;
+}
+
+.trip-main .trip-route {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.route-arrow {
+  color: var(--accent);
+}
+
+.trip-main .trip-info {
+  display: flex;
+  gap: 20px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.trip-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .my-trip-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .trip-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .trip-main .trip-info {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
